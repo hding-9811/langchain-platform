@@ -1,0 +1,37 @@
+langchain-platform
+├── src
+│   ├── config
+│   │   └── settings.py
+│   ├── chains
+│   │   ├── __init__.py
+│   │   └── custom_chains.py
+│   ├── agents
+│   │   ├── __init__.py 
+│   │   └── custom_agents.py
+│   ├── prompts
+│   │   ├── __init__.py
+│   │   └── templates.py
+│   ├── models
+│   │   ├── __init__.py
+│   │   └── model_config.py
+│   ├── utils
+│   │   ├── __init__.py
+│   │   └── helpers.py
+│   ├── api
+│   │   ├── __init__.py
+│   │   └── routes.py
+│   └── main.py
+├── tests
+│   ├── __init__.py
+│   └── test_chains.py
+├── requirements.txt
+├── .env
+├── .gitignore
+└── README.md
+
+langchain-platform/langchain-platform/requirements.txt
+langchain
+requests
+flask
+pytest
+dotenv
